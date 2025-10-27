@@ -1,17 +1,4 @@
-# Welcome to MkDocs
-
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
-
-## Commands
-
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+# Pagina de inicio del examen de Miguel Vallet Bueno, 2ASIX 27/10/2025
+## Esta pagina sirve para moverse a las demás paginas del examen
+![Pagina de comandos](./comandos.md)
+![Pagina de documentación del proceso](./documentacion.md)
