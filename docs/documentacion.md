@@ -20,3 +20,6 @@
 
 ### Y ahora si hacemos los comandos de mkdocs
 ![img8](./imagenes/img8.png)
+
+### Y subimos la rama documentación
+![img9](./imagenes/img9.png)
